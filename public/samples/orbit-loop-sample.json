@@ -1,0 +1,348 @@
+{
+  "schema": "motion-studio-scene",
+  "version": 1,
+  "id": "sample-orbit",
+  "name": "Orbit loop (sample)",
+  "width": 1280,
+  "height": 720,
+  "fps": 30,
+  "durationMs": 6000,
+  "background": "#1b1b2f",
+  "layers": [
+    {
+      "id": "wheel",
+      "name": "Wheel",
+      "type": "group",
+      "parentId": null,
+      "inMs": 0,
+      "outMs": 6000,
+      "visible": true,
+      "transform": {
+        "x": 640,
+        "y": 360,
+        "scale": 1,
+        "rotation": 0,
+        "opacity": 1
+      },
+      "keys": {
+        "rotation": [
+          {
+            "t": 0,
+            "v": 0,
+            "ease": "linear"
+          },
+          {
+            "t": 6000,
+            "v": 360,
+            "ease": "hold"
+          }
+        ]
+      },
+      "width": 0,
+      "height": 0,
+      "fill": "#ffffff",
+      "text": "",
+      "fontSize": 0
+    },
+    {
+      "id": "spoke-a",
+      "name": "Spoke A",
+      "type": "rect",
+      "parentId": "wheel",
+      "inMs": 0,
+      "outMs": 6000,
+      "visible": true,
+      "transform": {
+        "x": 0,
+        "y": 0,
+        "scale": 1,
+        "rotation": 0,
+        "opacity": 1
+      },
+      "keys": {},
+      "width": 320,
+      "height": 20,
+      "fill": "#f4b942",
+      "text": "",
+      "fontSize": 0
+    },
+    {
+      "id": "spoke-b",
+      "name": "Spoke B",
+      "type": "rect",
+      "parentId": "wheel",
+      "inMs": 0,
+      "outMs": 6000,
+      "visible": true,
+      "transform": {
+        "x": 0,
+        "y": 0,
+        "scale": 1,
+        "rotation": 60,
+        "opacity": 1
+      },
+      "keys": {},
+      "width": 320,
+      "height": 20,
+      "fill": "#f4b942",
+      "text": "",
+      "fontSize": 0
+    },
+    {
+      "id": "bead-0",
+      "name": "Bead 1",
+      "type": "ellipse",
+      "parentId": "wheel",
+      "inMs": 0,
+      "outMs": 6000,
+      "visible": true,
+      "transform": {
+        "x": 200,
+        "y": 0,
+        "scale": 1,
+        "rotation": 0,
+        "opacity": 1
+      },
+      "keys": {},
+      "width": 40,
+      "height": 40,
+      "fill": "#3ec5b0",
+      "text": "",
+      "fontSize": 0
+    },
+    {
+      "id": "bead-1",
+      "name": "Bead 2",
+      "type": "ellipse",
+      "parentId": "wheel",
+      "inMs": 0,
+      "outMs": 6000,
+      "visible": true,
+      "transform": {
+        "x": 100,
+        "y": 173,
+        "scale": 1,
+        "rotation": 0,
+        "opacity": 1
+      },
+      "keys": {},
+      "width": 40,
+      "height": 40,
+      "fill": "#7aa7ff",
+      "text": "",
+      "fontSize": 0
+    },
+    {
+      "id": "bead-2",
+      "name": "Bead 3",
+      "type": "ellipse",
+      "parentId": "wheel",
+      "inMs": 0,
+      "outMs": 6000,
+      "visible": true,
+      "transform": {
+        "x": -100,
+        "y": 173,
+        "scale": 1,
+        "rotation": 0,
+        "opacity": 1
+      },
+      "keys": {},
+      "width": 40,
+      "height": 40,
+      "fill": "#3ec5b0",
+      "text": "",
+      "fontSize": 0
+    },
+    {
+      "id": "bead-3",
+      "name": "Bead 4",
+      "type": "ellipse",
+      "parentId": "wheel",
+      "inMs": 0,
+      "outMs": 6000,
+      "visible": true,
+      "transform": {
+        "x": -200,
+        "y": 0,
+        "scale": 1,
+        "rotation": 0,
+        "opacity": 1
+      },
+      "keys": {},
+      "width": 40,
+      "height": 40,
+      "fill": "#7aa7ff",
+      "text": "",
+      "fontSize": 0
+    },
+    {
+      "id": "bead-4",
+      "name": "Bead 5",
+      "type": "ellipse",
+      "parentId": "wheel",
+      "inMs": 0,
+      "outMs": 6000,
+      "visible": true,
+      "transform": {
+        "x": -100,
+        "y": -173,
+        "scale": 1,
+        "rotation": 0,
+        "opacity": 1
+      },
+      "keys": {},
+      "width": 40,
+      "height": 40,
+      "fill": "#3ec5b0",
+      "text": "",
+      "fontSize": 0
+    },
+    {
+      "id": "bead-5",
+      "name": "Bead 6",
+      "type": "ellipse",
+      "parentId": "wheel",
+      "inMs": 0,
+      "outMs": 6000,
+      "visible": true,
+      "transform": {
+        "x": 100,
+        "y": -173,
+        "scale": 1,
+        "rotation": 0,
+        "opacity": 1
+      },
+      "keys": {},
+      "width": 40,
+      "height": 40,
+      "fill": "#7aa7ff",
+      "text": "",
+      "fontSize": 0
+    },
+    {
+      "id": "hub",
+      "name": "Hub",
+      "type": "ellipse",
+      "parentId": "wheel",
+      "inMs": 0,
+      "outMs": 6000,
+      "visible": true,
+      "transform": {
+        "x": 0,
+        "y": 0,
+        "scale": 1,
+        "rotation": 0,
+        "opacity": 1
+      },
+      "keys": {},
+      "width": 70,
+      "height": 70,
+      "fill": "#e7e3d4",
+      "text": "",
+      "fontSize": 0
+    },
+    {
+      "id": "bouncer",
+      "name": "Bouncer",
+      "type": "ellipse",
+      "parentId": null,
+      "inMs": 0,
+      "outMs": 6000,
+      "visible": true,
+      "transform": {
+        "x": 200,
+        "y": 620,
+        "scale": 1,
+        "rotation": 0,
+        "opacity": 1
+      },
+      "keys": {
+        "x": [
+          {
+            "t": 0,
+            "v": 200,
+            "ease": "linear"
+          },
+          {
+            "t": 6000,
+            "v": 1080,
+            "ease": "hold"
+          }
+        ],
+        "y": [
+          {
+            "t": 0,
+            "v": 620,
+            "ease": "easeInOut"
+          },
+          {
+            "t": 500,
+            "v": 260,
+            "ease": "easeInOut"
+          },
+          {
+            "t": 1000,
+            "v": 620,
+            "ease": "easeInOut"
+          },
+          {
+            "t": 1500,
+            "v": 260,
+            "ease": "easeInOut"
+          },
+          {
+            "t": 2000,
+            "v": 620,
+            "ease": "easeInOut"
+          },
+          {
+            "t": 2500,
+            "v": 260,
+            "ease": "easeInOut"
+          },
+          {
+            "t": 3000,
+            "v": 620,
+            "ease": "easeInOut"
+          },
+          {
+            "t": 3500,
+            "v": 260,
+            "ease": "easeInOut"
+          },
+          {
+            "t": 4000,
+            "v": 620,
+            "ease": "easeInOut"
+          },
+          {
+            "t": 4500,
+            "v": 260,
+            "ease": "easeInOut"
+          },
+          {
+            "t": 5000,
+            "v": 620,
+            "ease": "easeInOut"
+          },
+          {
+            "t": 5500,
+            "v": 260,
+            "ease": "easeInOut"
+          },
+          {
+            "t": 6000,
+            "v": 620,
+            "ease": "hold"
+          }
+        ]
+      },
+      "width": 56,
+      "height": 56,
+      "fill": "#ef6c57",
+      "text": "",
+      "fontSize": 0
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "name": "motion-studio",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Offline deterministic 2D motion-graphics editor: scene canvas, layers, keyframes, timeline, PNG export.",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --port 5202 --strictPort --host 127.0.0.1",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview --port 5202 --strictPort --host 127.0.0.1",
+    "start": "npm run build && npm run preview",
+    "test": "vitest run",
+    "test:e2e": "playwright test",
+    "test:all": "npm test && npm run test:e2e",
+    "samples": "tsx scripts/write-samples.ts",
+    "reset": "npm run samples && echo 'Samples written to public/samples. In the app, use Reset to samples to reseed IndexedDB.'"
+  },
+  "dependencies": {
+    "idb": "^8.0.4",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.0",
+    "@types/pngjs": "^6.0.5",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "fake-indexeddb": "^6.2.9",
+    "pngjs": "^7.0.0",
+    "tsx": "^4.23.15",
+    "typescript": "^5.9.3",
+    "vite": "^8.4.2",
+    "vitest": "^5.1.2"
+  }
+}

@@ -1,0 +1,12 @@
+node_modules
+dist
+playwright-report
+test-results
+blob-report
+coverage
+*.local.db
+.DS_Store
+.vscode/
+.idea/
+.vitest/
+*.tsbuildinfo

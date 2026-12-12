@@ -1,0 +1,245 @@
+{
+  "schema": "motion-studio-scene",
+  "version": 1,
+  "id": "sample-title",
+  "name": "Title card (sample)",
+  "width": 1280,
+  "height": 720,
+  "fps": 30,
+  "durationMs": 10000,
+  "background": "#0d1b2a",
+  "layers": [
+    {
+      "id": "title-group",
+      "name": "Title block",
+      "type": "group",
+      "parentId": null,
+      "inMs": 0,
+      "outMs": 10000,
+      "visible": true,
+      "transform": {
+        "x": 640,
+        "y": 360,
+        "scale": 1,
+        "rotation": 0,
+        "opacity": 1
+      },
+      "keys": {
+        "opacity": [
+          {
+            "t": 8000,
+            "v": 1,
+            "ease": "easeInOut"
+          },
+          {
+            "t": 9000,
+            "v": 0,
+            "ease": "hold"
+          }
+        ]
+      },
+      "width": 0,
+      "height": 0,
+      "fill": "#ffffff",
+      "text": "",
+      "fontSize": 0
+    },
+    {
+      "id": "headline",
+      "name": "Headline",
+      "type": "text",
+      "parentId": "title-group",
+      "inMs": 0,
+      "outMs": 10000,
+      "visible": true,
+      "transform": {
+        "x": 0,
+        "y": -40,
+        "scale": 1,
+        "rotation": 0,
+        "opacity": 0
+      },
+      "keys": {
+        "x": [
+          {
+            "t": 0,
+            "v": -340,
+            "ease": "easeInOut"
+          },
+          {
+            "t": 1200,
+            "v": 0,
+            "ease": "hold"
+          }
+        ],
+        "opacity": [
+          {
+            "t": 0,
+            "v": 0,
+            "ease": "easeInOut"
+          },
+          {
+            "t": 1000,
+            "v": 1,
+            "ease": "hold"
+          }
+        ]
+      },
+      "width": 0,
+      "height": 0,
+      "fill": "#e7e3d4",
+      "text": "MOTION",
+      "fontSize": 140
+    },
+    {
+      "id": "accent-bar",
+      "name": "Accent bar",
+      "type": "rect",
+      "parentId": "title-group",
+      "inMs": 0,
+      "outMs": 10000,
+      "visible": true,
+      "transform": {
+        "x": 0,
+        "y": 70,
+        "scale": 0,
+        "rotation": 0,
+        "opacity": 1
+      },
+      "keys": {
+        "scale": [
+          {
+            "t": 800,
+            "v": 0,
+            "ease": "easeInOut"
+          },
+          {
+            "t": 1800,
+            "v": 1,
+            "ease": "hold"
+          }
+        ]
+      },
+      "width": 640,
+      "height": 12,
+      "fill": "#f4b942",
+      "text": "",
+      "fontSize": 0
+    },
+    {
+      "id": "tagline",
+      "name": "Tagline",
+      "type": "text",
+      "parentId": "title-group",
+      "inMs": 0,
+      "outMs": 10000,
+      "visible": true,
+      "transform": {
+        "x": 0,
+        "y": 150,
+        "scale": 1,
+        "rotation": 0,
+        "opacity": 0
+      },
+      "keys": {
+        "opacity": [
+          {
+            "t": 2000,
+            "v": 0,
+            "ease": "easeInOut"
+          },
+          {
+            "t": 3000,
+            "v": 1,
+            "ease": "hold"
+          }
+        ]
+      },
+      "width": 0,
+      "height": 0,
+      "fill": "#3ec5b0",
+      "text": "Deterministic keyframes, frame-exact seeking",
+      "fontSize": 40
+    },
+    {
+      "id": "pulse-dot",
+      "name": "Pulse dot",
+      "type": "ellipse",
+      "parentId": null,
+      "inMs": 0,
+      "outMs": 10000,
+      "visible": true,
+      "transform": {
+        "x": 1120,
+        "y": 110,
+        "scale": 1,
+        "rotation": 0,
+        "opacity": 1
+      },
+      "keys": {
+        "scale": [
+          {
+            "t": 0,
+            "v": 1,
+            "ease": "easeInOut"
+          },
+          {
+            "t": 1000,
+            "v": 1.6,
+            "ease": "easeInOut"
+          },
+          {
+            "t": 2000,
+            "v": 1,
+            "ease": "easeInOut"
+          },
+          {
+            "t": 3000,
+            "v": 1.6,
+            "ease": "easeInOut"
+          },
+          {
+            "t": 4000,
+            "v": 1,
+            "ease": "easeInOut"
+          },
+          {
+            "t": 5000,
+            "v": 1.6,
+            "ease": "easeInOut"
+          },
+          {
+            "t": 6000,
+            "v": 1,
+            "ease": "easeInOut"
+          },
+          {
+            "t": 7000,
+            "v": 1.6,
+            "ease": "easeInOut"
+          },
+          {
+            "t": 8000,
+            "v": 1,
+            "ease": "easeInOut"
+          },
+          {
+            "t": 9000,
+            "v": 1.6,
+            "ease": "easeInOut"
+          },
+          {
+            "t": 10000,
+            "v": 1,
+            "ease": "hold"
+          }
+        ]
+      },
+      "width": 60,
+      "height": 60,
+      "fill": "#ef6c57",
+      "text": "",
+      "fontSize": 0
+    }
+  ]
+}
